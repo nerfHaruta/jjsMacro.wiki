@@ -4,6 +4,7 @@ global hotkeys
 
 |key|function|
 |-|-|
+|Z|Opens GUI|
 |Page Down|Reload Script|
 |Page Up|Suspend Script|
 |End|Exits Script|
